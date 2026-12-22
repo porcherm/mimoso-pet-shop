@@ -64,6 +64,10 @@ Verificação do build estático com o prefixo do GitHub Pages, servido localmen
 
 Após o deploy da versão 1.2.0, `npm test` foi executado contra o site publicado (`BASE_URL=https://porcherm.github.io`, `BASE_PATH=/<pasta>`): aprovado (código de saída 0), incluindo ausência de rolagem horizontal de 320 a 1440 px. Os números de Lighthouse acima continuam sendo da verificação local anterior ao deploy.
 
+### Toque e legibilidade 1.2.2 — 22/12/2026
+
+Auditoria em 390 px: nenhum alvo interativo visível abaixo de 44 px e nenhum texto abaixo de 12 px. Verificação local do build (prefixo do GitHub Pages): lint, typecheck, build e npm test aprovados. Lighthouse local (Desempenho / Acessibilidade / Boas práticas / SEO): mobile 90 / 100 / 96 / 63; desktop 100 / 100 / 96 / 63. Esta versão ainda não foi testada no site publicado.
+
 ## Limitações
 
 - Auditoria WCAG manual, testes de teclado e leitor de tela e revisão visual de screenshots não foram executados. As notas do Lighthouse acima são automáticas e variam entre execuções.
