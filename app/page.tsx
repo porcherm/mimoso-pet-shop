@@ -42,6 +42,20 @@ export default function Home() {
         </div>
       </section>
       <OfferGrid title="Conheça as opções" />
+      <section className="section mimoso-moments">
+        <div className="wrap split-story">
+          <div>
+            <p className="eyebrow">Um mimo para cada momento</p>
+            <h2>Cuidado gostoso de encaixar na rotina.</h2>
+            <p>Consulte produtos e cuidados para deixar o dia do seu pet mais confortável.</p>
+          </div>
+          <div className="info-stack">
+            <div><h3>Antes</h3><p>Encontre o que você precisa para se preparar.</p></div>
+            <div><h3>Durante</h3><p>Converse com a loja sobre a melhor opção.</p></div>
+            <div><h3>Depois</h3><p>Volte para casa com o cuidado combinado.</p></div>
+          </div>
+        </div>
+      </section>
       <FAQ />
       <ContactPanel />
     </>
